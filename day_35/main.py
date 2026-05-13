@@ -1,7 +1,7 @@
 import requests
 
 parameters =\
-    {"appid":"df7936e9b696d22b7e4d8fbf076d91ae",
+    {"appid":"",
     "lat":52.51,
     "lng":13.40,
      }
